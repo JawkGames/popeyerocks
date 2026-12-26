@@ -1,0 +1,18 @@
+{
+  "name": "popeyerocks",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Popeye Rocks",
+  "dependencies": {
+    "@capacitor-community/admob": "^8.3.0",
+    "@capacitor/android": "^8.5.3",
+    "@capacitor/cli": "^8.5.3",
+    "@capacitor/core": "^8.5.3"
+  },
+  "devDependencies": {
+    "@fontsource/lilita-one": "^6.0.0",
+    "fontkit": "^3.1.1",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6"
+  }
+}

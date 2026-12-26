@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover"
+  />
+  <title>Popeye Rocks</title
+  ><link rel="icon" href="assets/icon.png" />
+  <style>
+    @font-face {
+      font-family: Lilita;
+      src: url(assets/lilita-one-latin-400-normal.woff2);
+    }
+    @font-face {
+      font-family: Lilita;
+      src: url(assets/lilita-one-latin-ext-400-normal.woff2);
+      unicode-range: U+0100-024F;
+    }
+    body.native-app canvas,
+    body.native-app #load,
+    :fullscreen canvas {
+      width: 100vw !important;
+      height: 100vh !important;
+    }
+
+    * {
+      box-sizing: border-box;
+      touch-action: none;
+      user-select: none;
+    }
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #163d42 url(assets/cover.webp) center top/cover fixed;
+    }
+    body:before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: #102932bb;
+      backdrop-filter: blur(14px);
+    }
+    canvas,
+    #load {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: min(100vw, 177.77778vh) !important;
+      height: min(100vh, 56.25vw) !important;
+    }
+    #load {
+      z-index: 2;
+      background: #153331;
+    }
+    #load div {
+      position: absolute;
+      inset: 0;
+      background: url(assets/cover.webp) center/cover;
+      filter: grayscale(1);
+    }
+    #load #color {
+      filter: none;
+      transition: clip-path 100ms linear;
+      clip-path: inset(0 100% 0 0);
+    }
+  </style>
+  <body>
+    <section id="load" aria-label="Popeye Rocks">
+      <div></div>
+      <div id="color"></div>
+    </section>
+    <script src="lib/phaser.min.js"></script>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
